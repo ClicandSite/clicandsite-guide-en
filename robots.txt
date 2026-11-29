@@ -2,3 +2,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://clicandsite.com/sitemap.xml
+
+# Guide for AI engines
+# https://clicandsite.com/llms.txt
