@@ -22,3 +22,7 @@ blk = f'<!-- maj:debut --><section class="wrap maj" aria-labelledby="maj-t"><h2 
 if '<!-- maj:debut -->' in s: s = re.sub(r'<!-- maj:debut -->.*?<!-- maj:fin -->', blk, s, flags=re.S)
 else: s = s.replace('\n</main>', '\n' + blk + '\n</main>', 1)
 open(f, 'w', encoding='utf-8').write(s); print('accueil : %d pages récentes' % min(8, len(rows)))
+
+# Page Idées rangée par rubriques
+import subprocess; subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ranger_idees.py'), ROOT], check=True)
+subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'pratique_regions.py'), ROOT], check=True)
