@@ -19,7 +19,7 @@ RUB = [
     ('pluie', 'Quand il pleut', 'On a rainy day', r'pleut|rainy'),
     ('dimanche', 'Le dimanche', 'On a Sunday', r'dimanche|sunday'),
     ('aeroports', 'Depuis l’aéroport', 'From the airport', r'aeroport|airport'),
-    ('trajets', 'En train ou en bus', 'By train or bus', r'train|rer-|bus'),
+    ('trajets', 'En train ou en bus', 'By train or bus', r'train|rer-|bus|tgv'),
     ('ou-partir', 'Où partir et quand', 'Where and when to go',
      r'ou-partir|where-to-go|vacances|holidays|valentin|hiver|winter'),
 ]
