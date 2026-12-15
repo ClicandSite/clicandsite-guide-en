@@ -97,12 +97,12 @@
   <url><loc>https://clicandsite.com/loire-valley/amboise/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://clicandsite.com/loire-valley/villandry/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://clicandsite.com/provence/</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://clicandsite.com/provence/avignon/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://clicandsite.com/provence/aix-en-provence/</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://clicandsite.com/provence/marseille/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://clicandsite.com/provence/avignon/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://clicandsite.com/provence/aix-en-provence/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://clicandsite.com/provence/marseille/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://clicandsite.com/provence/calanques/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://clicandsite.com/provence/gordes/</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://clicandsite.com/provence/baux-de-provence/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://clicandsite.com/provence/baux-de-provence/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://clicandsite.com/french-riviera/lemon-festival-menton/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://clicandsite.com/french-riviera/nice-carnival/</loc><lastmod>2026-11-22</lastmod></url>
   <url><loc>https://clicandsite.com/french-riviera/christmas-french-riviera/</loc><lastmod>2026-12-06</lastmod></url>
@@ -148,7 +148,7 @@
   <url><loc>https://clicandsite.com/basque-country/saint-jean-de-luz/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://clicandsite.com/basque-country/bayonne/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://clicandsite.com/basque-country/espelette/</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://clicandsite.com/provence/arles/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://clicandsite.com/provence/arles/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://clicandsite.com/provence/camargue/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://clicandsite.com/provence/isle-sur-la-sorgue/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://clicandsite.com/french-riviera/la-croisette/</loc><lastmod>2026-12-08</lastmod></url>
@@ -278,7 +278,7 @@
   <url><loc>https://clicandsite.com/ideas/nice-rainy-day/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://clicandsite.com/ideas/paris-rainy-day/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://clicandsite.com/ideas/monaco-rainy-day/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://clicandsite.com/ideas/french-riviera-christmas-day-new-years-day/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://clicandsite.com/ideas/french-riviera-christmas-day-new-years-day/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://clicandsite.com/ideas/antibes-on-a-sunday/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://clicandsite.com/ideas/menton-on-a-sunday/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://clicandsite.com/ideas/strasbourg-rainy-day/</loc><lastmod>2026-12-13</lastmod></url>
@@ -287,9 +287,9 @@
   <url><loc>https://clicandsite.com/ideas/bordeaux-rainy-day/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://clicandsite.com/ideas/biarritz-rainy-day/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://clicandsite.com/ideas/bayonne-rainy-day/</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://clicandsite.com/ideas/avignon-rainy-day/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://clicandsite.com/ideas/avignon-rainy-day/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://clicandsite.com/ideas/aix-en-provence-rainy-day/</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://clicandsite.com/ideas/marseille-rainy-day/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://clicandsite.com/ideas/marseille-rainy-day/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://clicandsite.com/ideas/cdg-airport-to-paris/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://clicandsite.com/ideas/orly-airport-to-paris/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://clicandsite.com/ideas/nice-to-monaco-train-bus/</loc><lastmod>2026-12-13</lastmod></url>
@@ -319,7 +319,7 @@
   <url><loc>https://clicandsite.com/ideas/nice-to-antibes-train/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://clicandsite.com/ideas/strasbourg-colmar-christmas-day/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://clicandsite.com/ideas/monaco-on-a-sunday/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://clicandsite.com/ideas/marseille-on-a-sunday/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://clicandsite.com/ideas/marseille-on-a-sunday/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://clicandsite.com/ideas/rennes-to-saint-malo-train/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://clicandsite.com/ideas/paris-to-saint-malo-train/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://clicandsite.com/ideas/paris-to-bayeux-train/</loc><lastmod>2026-12-14</lastmod></url>
