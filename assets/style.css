@@ -358,3 +358,6 @@ html.s-open{overflow:hidden}
 .maj__l li{display:flex;justify-content:space-between;gap:1rem;padding:.6rem 0;border-bottom:1px solid rgba(19,50,75,.12)}
 .maj__l a{color:var(--encre);font-weight:600;text-decoration:none}.maj__l a:hover{text-decoration:underline}
 .maj__d{color:#5b6f80;font-size:.9rem;white-space:nowrap}
+/* 15/12/2026 : tableaux larges défilent dans leur cadre sur mobile (la page ne déborde plus) */
+@media (max-width:640px){table.tbl{display:block;max-width:100%;overflow-x:auto}}
+article.prose{min-width:0}
